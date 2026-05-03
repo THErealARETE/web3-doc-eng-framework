@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://therealarete.github.io/web3-doc-eng-framework/latest/</loc>
+         <lastmod>2026-05-03</lastmod>
+    </url>
+    <url>
+         <loc>https://therealarete.github.io/web3-doc-eng-framework/latest/explanation/docs-as-code/</loc>
+         <lastmod>2026-05-03</lastmod>
+    </url>
+    <url>
+         <loc>https://therealarete.github.io/web3-doc-eng-framework/latest/how-to/embed-source-code/</loc>
+         <lastmod>2026-05-03</lastmod>
+    </url>
+    <url>
+         <loc>https://therealarete.github.io/web3-doc-eng-framework/latest/reference/api-reference/</loc>
+         <lastmod>2026-05-03</lastmod>
+    </url>
+    <url>
+         <loc>https://therealarete.github.io/web3-doc-eng-framework/latest/tutorials/quick-start/</loc>
+         <lastmod>2026-05-03</lastmod>
+    </url>
+</urlset>
