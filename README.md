@@ -1,6 +1,6 @@
 # web3-doc-eng-framework
 
-**A Showcase of Documentation Engineering for the Second Age of Polkadot.**
+**A Showcase of Documentation Engineering.**
 
 This repository is a working demonstration of the Docs-as-Code principles I apply in production documentation pipelines — built specifically to show what a Documentation Engineer who thinks like a software engineer looks like in practice.
 
