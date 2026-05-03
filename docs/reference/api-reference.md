@@ -5,7 +5,8 @@ description: "Complete reference for the VaultCore contract interface — auto-g
 
 # API Reference
 
-> This page is generated from inline documentation in [`src/dummy_logic.rs`](../../src/dummy_logic.rs).
+> This page is generated from inline documentation in
+> [`src/dummy_logic.rs`](https://github.com/THErealARETE/web3-doc-eng-framework/blob/main/src/dummy_logic.rs).
 > Do not edit this page directly — update the source file instead.
 
 ---
