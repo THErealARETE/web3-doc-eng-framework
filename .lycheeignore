@@ -1,0 +1,5 @@
+# Medium blocks automated link checkers with 403 — exclude the domain
+https://medium.com/*
+
+# GitHub Pages URL won't exist until after first deploy
+https://therealarete.github.io/*

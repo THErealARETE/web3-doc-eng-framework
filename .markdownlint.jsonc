@@ -1,0 +1,10 @@
+{
+  // MD013 — line length: disabled. Tables and long URLs make 80-char limits impractical.
+  "MD013": false,
+
+  // MD025 — single H1: disabled. Frontmatter 'title' + '# Heading' triggers a false positive.
+  "MD025": false,
+
+  // MD041 — first line heading: disabled. Frontmatter precedes the first heading.
+  "MD041": false
+}
