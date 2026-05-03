@@ -1,6 +1,23 @@
+# MkDocs build output
 site/
-.cache/
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.egg-info/
+venv/
+.venv/
+.cache/
+
+# Node (markdownlint local dev tooling)
+node_modules/
+
+# Link checker output
+lychee/
+
+# macOS
 .DS_Store
+
+# Internal planning — not for deployment
 PRD.md

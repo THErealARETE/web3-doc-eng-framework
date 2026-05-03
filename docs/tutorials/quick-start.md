@@ -46,7 +46,7 @@ This runs the following source file directly:
 
 You should see output similar to:
 
-```
+```text
 Connected to local fork at block 19500000
 Vault balance: 1000.00 USDC
 Transaction submitted: 0xabc...

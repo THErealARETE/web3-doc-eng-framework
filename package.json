@@ -1,0 +1,13 @@
+{
+  "name": "web3-doc-eng-framework",
+  "private": true,
+  "scripts": {
+    "lint": "markdownlint-cli2 'docs/**/*.md'",
+    "lint:fix": "markdownlint-cli2 --fix 'docs/**/*.md'",
+    "serve": "mkdocs serve",
+    "build": "mkdocs build --strict"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.22.1"
+  }
+}

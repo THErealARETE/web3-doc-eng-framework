@@ -24,7 +24,7 @@ Automation doesn't get tired. It doesn't forget. It runs the same check on every
 ## What Changes in Practice
 
 | Traditional Approach | Docs-as-Code Approach |
-|---------------------|----------------------|
+| -------------------- | --------------------- |
 | Docs written in a wiki or Google Doc | Docs written in Markdown, version-controlled alongside code |
 | Updated when someone remembers | Updated in the same PR as the code change |
 | Code examples maintained by hand | Code examples pulled from tested source files via snippets |

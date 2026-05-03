@@ -30,7 +30,7 @@ This framework demonstrates the engineering approach to prevent that: treat docu
 This site is organized using the **Diátaxis** information architecture framework:
 
 | Section | Purpose | When to use it |
-|---------|---------|----------------|
+| ------- | ------- | -------------- |
 | **Tutorials** | Learning-oriented — guides a beginner through a complete task | First time working with a feature |
 | **How-To Guides** | Task-oriented — solves a specific problem | Already know the basics, need to do something |
 | **Reference** | Information-oriented — accurate, complete, no explanation | Looking up a function, parameter, or address |

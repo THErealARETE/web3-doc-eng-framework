@@ -15,12 +15,12 @@ description: "How to pull live, compilable source code from /src directly into d
 
 Instead of writing a code block in Markdown:
 
-```markdown
-# Don't do this — it will drift
+````markdown
 ```python
+# Don't do this — it will drift
 client = PolkadotClient(rpc="wss://rpc.polkadot.io")
 ```
-```
+````
 
 Reference the actual file:
 

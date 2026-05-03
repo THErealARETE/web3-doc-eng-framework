@@ -25,7 +25,7 @@ The primary vault contract. Manages collateral deposits, withdrawals, and share 
 ## Deployed Addresses
 
 | Network | Address | Version |
-|---------|---------|---------|
+| ------- | ------- | ------- |
 | Mainnet | `0x1234...abcd` | `2.1.0` |
 | Westend Testnet | `0x5678...efgh` | `2.1.0` |
 | Rococo | `0x9abc...ijkl` | `2.0.0` |
