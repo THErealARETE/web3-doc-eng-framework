@@ -1,0 +1,83 @@
+site_name: "Web3 Doc Engineering Framework"
+site_url: "https://therealarete.github.io/web3-doc-eng-framework/"
+site_description: "A showcase of Docs-as-Code engineering for the Second Age of Polkadot."
+site_author: "THErealARETE"
+repo_url: "https://github.com/THErealARETE/web3-doc-eng-framework"
+repo_name: "THErealARETE/web3-doc-eng-framework"
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: pink
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: deep purple
+      accent: pink
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.code.annotate
+    - search.suggest
+    - search.highlight
+
+extra:
+  version:
+    provider: mike
+    default: latest
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/THErealARETE
+    - icon: fontawesome/brands/medium
+      link: https://medium.com/@amuzu.benj
+
+markdown_extensions:
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - mike:
+      alias_type: symlink
+      redirect_template: null
+      deploy_prefix: ""
+      canonical_version: latest
+      version_selector: true
+      css_dir: css
+      javascript_dir: js
+
+# Diátaxis Information Architecture
+nav:
+  - Home: index.md
+  - Tutorials:
+      - Quick Start: tutorials/quick-start.md
+  - How-To Guides:
+      - Embed Source Code in Docs: how-to/embed-source-code.md
+  - Reference:
+      - API Reference: reference/api-reference.md
+  - Explanation:
+      - The Docs-as-Code Philosophy: explanation/docs-as-code.md
